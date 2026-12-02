@@ -59,6 +59,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 开源（MIT）的 JavaScript/TypeScript 加密货币交易所 SDK，通过 REST API 和 WebSocket 接入 Binance、Bybit、OKX 等交易所的行情和账户数据。
   - `免费` `加密货币`
 
+- [Hanzilla Local-First B2B Finance Tools](https://github.com/hanzili/local-first-b2b-tools)
+  - 开源（MIT）离线财务、会计与税务数据处理 CLI 集合及配套 100% 浏览器本地工具（[tools.hanzilla.co](https://tools.hanzilla.co)），覆盖银行对账单 QBO/OFX 校验、CSV 转 QBO、ASC 842 租赁摊销、13 周直接法现金流与 ABL 借款基数、CRE 租金表 NOI/DSCR 与股权 Cap Table 测算，数据本地处理零上传。
+  - `免费` `全球`
+
 - [Nasdaq Data Link](https://data.nasdaq.com/)
   - 纳斯达克旗下的金融与经济数据平台，前身为 Quandl。
   - `免费增值` `全球`

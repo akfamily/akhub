@@ -59,6 +59,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Open-source (MIT) JavaScript and TypeScript SDKs for the REST and WebSocket APIs of crypto exchanges such as Binance, Bybit and OKX, covering market and account data.
   - `Free` `Crypto`
 
+- [Hanzilla Local-First B2B Finance Tools](https://github.com/hanzili/local-first-b2b-tools)
+  - Open-source (MIT) offline financial, accounting, and tax CLI collection with companion 100% browser-local tools ([tools.hanzilla.co](https://tools.hanzilla.co)) covering bank statement QBO/OFX validation, CSV-to-QBO conversion, ASC 842 lease schedules, 13-week direct cash flow & ABL borrowing base, CRE rent roll NOI/DSCR, and SAFE cap table modeling with zero uploads.
+  - `Free` `Global`
+
 - [Nasdaq Data Link](https://data.nasdaq.com/)
   - Nasdaq's financial and economic data platform, formerly known as Quandl.
   - `Freemium` `Global`

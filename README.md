@@ -199,6 +199,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 覆盖 18 种货币的宏观经济数据发布、发布日历、外汇即期汇率和 CFTC 持仓报告（COT）数据。
   - `付费` `API` `全球`
 
+- [AllRatesToday](https://allratestoday.com/central-bank-rates-api/)
+  - 汇率 API：141 家央行和 68 个税务与海关机构的官方汇率，以及 160 多种货币约每 60 秒刷新的实时中间价；历史数据仅限付费套餐。
+  - `免费增值` `API` `全球`
+
 - [加密货币恐惧与贪婪指数（alternative.me）](https://alternative.me/crypto/fear-and-greed-index/)
   - 衡量加密货币市场情绪的每日指数，提供免费 API 和历史数据，使用时需注明数据来源。
   - `免费` `API` `加密货币`

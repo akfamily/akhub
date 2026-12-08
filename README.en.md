@@ -199,8 +199,8 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Macroeconomic releases, release calendars, FX spot rates and CFTC COT data covering 18 currencies.
   - `Paid` `API` `Global`
 
-- [AllRatesToday](https://allratestoday.com/central-bank-rates-api/)
-  - Exchange rate API with official rates from 141 central banks and 68 tax and customs authorities, plus live mid-market rates for 160+ currencies refreshed about every 60 seconds; history is on paid plans.
+- [AllRatesToday](https://allratestoday.com/)
+  - Exchange rate API with official rates published by 141 central banks and 68 tax and customs authorities, plus live mid-market rates for 160+ currencies; historical data requires a paid plan.
   - `Freemium` `API` `Global`
 
 - [Crypto Fear & Greed Index (alternative.me)](https://alternative.me/crypto/fear-and-greed-index/)
@@ -256,6 +256,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
 - [China Exchange Circulars](https://chinaexchangecirculars.com/)
   - Daily trading parameters (margins, price limits, fees, position limits) for futures listed on China's six futures exchanges, plus English summaries of exchange notices; web pages and RSS are free, alerts and data exports are paid.
   - `Freemium` `China`
+
+- [FlashAlpha](https://flashalpha.com)
+  - Options analytics API for US equities, ETFs and CME futures: gamma, delta, vanna and charm exposure by strike, volatility surfaces, options flow, 0DTE analytics and minute-level historical replay; the free plan allows 5 requests per day.
+  - `Freemium` `API` `US`
 
 ## Quant Research Frameworks
 

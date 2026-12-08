@@ -199,8 +199,8 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 覆盖 18 种货币的宏观经济数据发布、发布日历、外汇即期汇率和 CFTC 持仓报告（COT）数据。
   - `付费` `API` `全球`
 
-- [AllRatesToday](https://allratestoday.com/central-bank-rates-api/)
-  - 汇率 API：141 家央行和 68 个税务与海关机构的官方汇率，以及 160 多种货币约每 60 秒刷新的实时中间价；历史数据仅限付费套餐。
+- [AllRatesToday](https://allratestoday.com/)
+  - 汇率 API：141 家央行和 68 个税务与海关机构公布的官方汇率，以及 160 多种货币的实时中间价；历史数据需付费。
   - `免费增值` `API` `全球`
 
 - [加密货币恐惧与贪婪指数（alternative.me）](https://alternative.me/crypto/fear-and-greed-index/)
@@ -256,6 +256,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
 - [China Exchange Circulars](https://chinaexchangecirculars.com/)
   - 国内六家期货交易所上市品种的每日交易参数（保证金、涨跌停板、手续费、持仓限额）和交易所公告的英文摘要；网页和 RSS 免费，变化提醒和数据导出需付费。
   - `免费增值` `中国`
+
+- [FlashAlpha](https://flashalpha.com)
+  - 美国股票、ETF 和 CME 期货的期权分析 API：按行权价的 Gamma、Delta、Vanna、Charm 敞口，波动率曲面、期权资金流、0DTE 分析和分钟级历史回放；免费套餐每天 5 次请求。
+  - `免费增值` `API` `美国`
 
 ## 量化投研框架
 

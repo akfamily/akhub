@@ -199,6 +199,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Macroeconomic releases, release calendars, FX spot rates and CFTC COT data covering 18 currencies.
   - `Paid` `API` `Global`
 
+- [AllRatesToday](https://allratestoday.com/central-bank-rates-api/)
+  - Exchange rate API with official rates from 141 central banks and 68 tax and customs authorities, plus live mid-market rates for 160+ currencies refreshed about every 60 seconds; history is on paid plans.
+  - `Freemium` `API` `Global`
+
 - [Crypto Fear & Greed Index (alternative.me)](https://alternative.me/crypto/fear-and-greed-index/)
   - A daily index of cryptocurrency market sentiment, with a free API and historical data; attribution is required.
   - `Free` `API` `Crypto`

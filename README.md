@@ -59,6 +59,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 开源（MIT）的 JavaScript/TypeScript 加密货币交易所 SDK，通过 REST API 和 WebSocket 接入 Binance、Bybit、OKX 等交易所的行情和账户数据。
   - `免费` `加密货币`
 
+- [raikiri](https://github.com/TeachPenguinsFly/raikiri)
+  - 开源（LGPL-3.0）C++23 加密货币交易框架，通过一个接口和共享内存获取 43 家交易所的实时行情（现货、永续、交割、期权），支持模拟盘交易，附带合并订单簿的 Web 终端；行情无需 API key；[文档](https://teachpenguinsfly.github.io/raikiri/)。
+  - `免费` `加密货币`
+
 - [Nasdaq Data Link](https://data.nasdaq.com/)
   - 纳斯达克旗下的金融与经济数据平台，前身为 Quandl。
   - `免费增值` `全球`

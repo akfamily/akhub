@@ -59,6 +59,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Open-source (MIT) JavaScript and TypeScript SDKs for the REST and WebSocket APIs of crypto exchanges such as Binance, Bybit and OKX, covering market and account data.
   - `Free` `Crypto`
 
+- [raikiri](https://github.com/TeachPenguinsFly/raikiri)
+  - Open-source (LGPL-3.0) C++23 framework for live market data from 43 crypto exchanges (spot, perpetuals, dated futures, options) through one interface read from shared memory, with paper trading and a web terminal with merged order books; market data needs no API keys; [docs](https://teachpenguinsfly.github.io/raikiri/).
+  - `Free` `Crypto`
+
 - [Nasdaq Data Link](https://data.nasdaq.com/)
   - Nasdaq's financial and economic data platform, formerly known as Quandl.
   - `Freemium` `Global`

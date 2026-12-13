@@ -261,6 +261,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 美国股票、ETF 和 CME 期货的期权分析 API：按行权价的 Gamma、Delta、Vanna、Charm 敞口，波动率曲面、期权资金流、0DTE 分析和分钟级历史回放；免费套餐每天 5 次请求。
   - `免费增值` `API` `美国`
 
+- [Fair Value Calculator](https://fairvalue-calculator.com/)
+  - 全球 4 万多只上市股票的公允价值估算和 0～100 质量评分，综合最多 26 个估值模型（DCF、股利贴现、PEG 等）；网页可免费查看，可通过 MCP 服务器接入，免费账号每天 3 次完整估值。
+  - `免费增值` `API` `全球`
+
 ## 量化投研框架
 
 - [AKQuant](https://github.com/akfamily/akquant)

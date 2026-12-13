@@ -261,6 +261,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Options analytics API for US equities, ETFs and CME futures: gamma, delta, vanna and charm exposure by strike, volatility surfaces, options flow, 0DTE analytics and minute-level historical replay; the free plan allows 5 requests per day.
   - `Freemium` `API` `US`
 
+- [Fair Value Calculator](https://fairvalue-calculator.com/)
+  - Fair value estimates and a 0-100 quality score for 40,000+ listed stocks worldwide, combining up to 26 valuation models (DCF, dividend discount, PEG and others); free to browse on the web, also available through an MCP server with 3 full valuations per day on a free account.
+  - `Freemium` `API` `Global`
+
 ## Quant Research Frameworks
 
 - [AKQuant](https://github.com/akfamily/akquant)

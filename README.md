@@ -265,6 +265,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 全球 4 万多只上市股票的公允价值估算和 0～100 质量评分，综合最多 26 个估值模型（DCF、股利贴现、PEG 等）；网页可免费查看，可通过 MCP 服务器接入，免费账号每天 3 次完整估值。
   - `免费增值` `API` `全球`
 
+- [Webin Prediction Market & Perp Funding API](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html)
+  - 跨平台预测市场（Polymarket、Kalshi v2、Manifold、Metaculus）赔率共识与套利价差，结合 Hyperliquid/OKX 永续合约资金费率与韩国 KRX/DART 上市公司信号；提供免注册实时预览接口与 Streamable HTTP MCP 服务。
+  - `免费增值` `API` `全球` `加密货币`
+
 ## 量化投研框架
 
 - [AKQuant](https://github.com/akfamily/akquant)

@@ -265,6 +265,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Fair value estimates and a 0-100 quality score for 40,000+ listed stocks worldwide, combining up to 26 valuation models (DCF, dividend discount, PEG and others); free to browse on the web, also available through an MCP server with 3 full valuations per day on a free account.
   - `Freemium` `API` `Global`
 
+- [Webin Prediction Market & Perp Funding API](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html)
+  - Cross-venue Polymarket, Kalshi v2, Manifold and Metaculus prediction market odds & arbitrage spreads plus Hyperliquid/OKX perpetual funding rates and South Korea KRX/DART corporate signals; zero-signup live preview endpoints and Streamable HTTP MCP server included.
+  - `Freemium` `API` `Global` `Crypto`
+
 ## Quant Research Frameworks
 
 - [AKQuant](https://github.com/akfamily/akquant)

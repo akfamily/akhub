@@ -265,6 +265,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Fair value estimates and a 0-100 quality score for 40,000+ listed stocks worldwide, combining up to 26 valuation models (DCF, dividend discount, PEG and others); free to browse on the web, also available through an MCP server with 3 full valuations per day on a free account.
   - `Freemium` `API` `Global`
 
+- [AlphAI](https://alphai.io)
+  - US financial news API and MCP server: every article gets per-ticker impact analysis, a category and a 1-10 relevance score at ingest, plus SEC Form 4 insider trades and 8-K filings.
+  - `Freemium` `API` `US`
+
 ## Quant Research Frameworks
 
 - [AKQuant](https://github.com/akfamily/akquant)

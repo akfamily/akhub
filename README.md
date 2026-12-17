@@ -265,6 +265,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 全球 4 万多只上市股票的公允价值估算和 0～100 质量评分，综合最多 26 个估值模型（DCF、股利贴现、PEG 等）；网页可免费查看，可通过 MCP 服务器接入，免费账号每天 3 次完整估值。
   - `免费增值` `API` `全球`
 
+- [AlphAI](https://alphai.io)
+  - 美股财经新闻 API 与 MCP 服务器：每条新闻入库时按股票代码给出影响分析、分类和 1～10 相关性评分，另有 SEC Form 4 内部人交易和 8-K 公告。
+  - `免费增值` `API` `美国`
+
 ## 量化投研框架
 
 - [AKQuant](https://github.com/akfamily/akquant)

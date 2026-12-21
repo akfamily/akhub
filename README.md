@@ -203,6 +203,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 汇率 API：141 家央行和 68 个税务与海关机构公布的官方汇率，以及 160 多种货币的实时中间价；历史数据需付费。
   - `免费增值` `API` `全球`
 
+- [UniRate](https://unirateapi.com/)
+  - 汇率 API：170 多种法定货币和加密资产的汇率，以及欧盟增值税税率；免费套餐包含最新汇率和货币换算，历史数据仅限付费套餐。
+  - `免费增值` `API` `全球`
+
 - [加密货币恐惧与贪婪指数（alternative.me）](https://alternative.me/crypto/fear-and-greed-index/)
   - 衡量加密货币市场情绪的每日指数，提供免费 API 和历史数据，使用时需注明数据来源。
   - `免费` `API` `加密货币`

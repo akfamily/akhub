@@ -203,6 +203,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Exchange rate API with official rates published by 141 central banks and 68 tax and customs authorities, plus live mid-market rates for 160+ currencies; historical data requires a paid plan.
   - `Freemium` `API` `Global`
 
+- [UniRate](https://unirateapi.com/)
+  - Exchange rate API for 170+ fiat currencies and crypto assets, plus EU VAT rates; the free plan covers latest rates and conversion, history is on paid plans.
+  - `Freemium` `API` `Global`
+
 - [Crypto Fear & Greed Index (alternative.me)](https://alternative.me/crypto/fear-and-greed-index/)
   - A daily index of cryptocurrency market sentiment, with a free API and historical data; attribution is required.
   - `Free` `API` `Crypto`

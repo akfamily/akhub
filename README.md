@@ -215,6 +215,8 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 按日期查询各市场开市或休市，覆盖国内期货和证券交易所、港交所与沪深港通，以及日本、韩国、LME、ICE、纽交所等海外市场；提供免注册的 JSON API 和 CC BY 4.0 开放数据。
   - `免费` `API` `中国` `全球`
 
+- [AI K-Stock Data](https://aikstockdata.com/) - 免费韩国股市数据（KOSPI/KOSDAQ/KONEX 确认收盘价、DART 披露、业绩），远程 MCP 服务器，无需 API 密钥：https://mcp.aikstockdata.com/mcp
+
 ## 商业数据源
 
 - [CSMAR](https://www.csmar.com/)

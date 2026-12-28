@@ -6,7 +6,7 @@
 
 ## 如何推荐数据源
 
-请使用 [issue 模板](https://github.com/akfamily/akhub/issues/new/choose)提交，中文或英文均可。维护者审核通过后会将其加入列表。
+请使用 [issue 模板](https://github.com/akfamily/akhub/issues/new/choose)提交，中文或英文均可。模板会询问上线时间和使用量证据（GitHub 星标、包下载量、用户数页面等），请如实填写。维护者审核通过后会将其加入列表。
 
 ## 收录标准
 
@@ -21,6 +21,11 @@
 - 刚上线、尚无用户基础的项目
 - 与金融或经济数据关系不大的服务
 - 链接失效或需要付费才能查看基本介绍的页面
+
+## 投稿后的审核
+
+- 由自动化账号（Bot）提交、作者账号创建不满 30 天，或者没有通过 issue 模板提交的投稿，会自动加上 `needs-triage` 标签，由维护者人工检查。
+- 请不要用脚本或 AI 向多个列表批量提交同一个项目；这类投稿通常不会被收录。
 
 ## 提交 PR
 
@@ -46,7 +51,7 @@ Thanks for helping improve this list!
 
 ### How to suggest a data source
 
-Please use the [issue templates](https://github.com/akfamily/akhub/issues/new/choose), in English or Chinese. A maintainer will review it and add it to the list if it is accepted.
+Please use the [issue templates](https://github.com/akfamily/akhub/issues/new/choose), in English or Chinese. The form asks for the launch date and usage evidence (GitHub stars, package downloads, a users page, etc.); please fill them in honestly. A maintainer will review it and add it to the list if it is accepted.
 
 ### Inclusion criteria
 
@@ -61,6 +66,11 @@ We usually do not include:
 - Newly launched projects without a user base
 - Services that are not closely related to financial or economic data
 - Broken links or pages that require payment to view basic information
+
+### Review after submission
+
+- Submissions from automated (bot) accounts, from accounts created less than 30 days ago, or not made through the issue form are automatically labelled `needs-triage` and reviewed by a maintainer.
+- Please do not use scripts or AI to bulk-submit the same project to multiple lists; such submissions are usually not included.
 
 ### Pull requests
 

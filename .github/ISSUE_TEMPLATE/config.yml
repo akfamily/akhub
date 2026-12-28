@@ -1,1 +1,5 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
+contact_links:
+  - name: 收录标准 / Inclusion criteria
+    url: https://github.com/akfamily/akhub/blob/main/CONTRIBUTING.md
+    about: 提交前请先阅读收录标准 / Please read the inclusion criteria before submitting

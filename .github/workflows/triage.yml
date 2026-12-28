@@ -1,0 +1,64 @@
+name: Triage
+
+# 给需要人工重点检查的投稿自动打 needs-triage 标签：
+# 作者是 Bot、账号创建不满 30 天，或者 issue 没有走表单（缺少 data-source 标签）。
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v9
+        with:
+          script: |
+            const item = context.payload.issue ?? context.payload.pull_request;
+            const isIssue = context.eventName === 'issues';
+            const reasons = [];
+
+            if (item.user.type === 'Bot') {
+              reasons.push(`author is a bot (${item.user.login})`);
+            }
+
+            const ageDays = (Date.now() - Date.parse(item.user.created_at)) / 86400000;
+            if (ageDays < 30) {
+              reasons.push(`account is ${Math.floor(ageDays)} days old`);
+            }
+
+            const labels = (item.labels ?? []).map((l) => l.name);
+            if (isIssue && !labels.includes('data-source')) {
+              reasons.push('submitted without the issue form');
+            }
+
+            if (reasons.length === 0) {
+              return;
+            }
+
+            const label = 'needs-triage';
+            try {
+              await github.rest.issues.createLabel({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                name: label,
+                color: 'fbca04',
+                description: 'Flagged for manual review: bot or new account, or submitted without the issue form',
+              });
+            } catch (error) {
+              if (error.status !== 422) throw error;
+            }
+
+            await github.rest.issues.addLabels({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: item.number,
+              labels: [label],
+            });
+
+            core.info(`Labelled #${item.number} for triage: ${reasons.join('; ')}`);

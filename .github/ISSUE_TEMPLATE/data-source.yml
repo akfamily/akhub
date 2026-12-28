@@ -8,6 +8,13 @@ body:
       value: |
         感谢推荐！提交前请先阅读 [CONTRIBUTING.md](https://github.com/akfamily/akhub/blob/main/CONTRIBUTING.md) 中的收录标准，中文或英文填写均可。
         Thanks for your suggestion! Please read the inclusion criteria in [CONTRIBUTING.md](https://github.com/akfamily/akhub/blob/main/CONTRIBUTING.md) first. You can write in Chinese or English.
+
+        - 刚上线、尚无用户基础的项目通常不会收录，请先确认已满足“成熟、使用广泛”这一条。
+          Newly launched projects without a user base are usually not included. Please make sure the project meets the "well-established and widely used" criterion.
+        - 自荐不会被直接拒绝，但请如实选择你与该数据源的关系。
+          Self-submissions are not rejected outright, but please disclose your affiliation honestly.
+        - 请不要用脚本或 AI 向多个列表批量提交同一个项目。
+          Please do not use scripts or AI to bulk-submit the same project to multiple lists.
   - type: input
     id: name
     attributes:
@@ -27,6 +34,22 @@ body:
     attributes:
       label: 一句话简介 / One-line description
       description: 提供哪些数据，覆盖哪些市场 / What data it provides and which markets it covers
+    validations:
+      required: true
+  - type: input
+    id: launched
+    attributes:
+      label: 上线时间 / When it launched
+      description: 官网、仓库或域名首次公开的大致日期 / Roughly when the site, repository or domain first went public
+      placeholder: 2024-06
+    validations:
+      required: true
+  - type: textarea
+    id: adoption
+    attributes:
+      label: 使用量证据 / Usage evidence
+      description: 说明它已上线一段时间并有稳定用户的依据，例如 GitHub 星标、包下载量、用户数页面等链接 / Evidence that it has been available for a while with a stable user base, such as GitHub stars, package downloads or links to a users page
+      placeholder: https://
     validations:
       required: true
   - type: dropdown

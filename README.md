@@ -215,6 +215,10 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
   - 按日期查询各市场开市或休市，覆盖国内期货和证券交易所、港交所与沪深港通，以及日本、韩国、LME、ICE、纽交所等海外市场；提供免注册的 JSON API 和 CC BY 4.0 开放数据。
   - `免费` `API` `中国` `全球`
 
+- [China Exchange Circulars](https://chinaexchangecirculars.com/)
+  - 国内六家期货交易所上市品种的每日交易参数（保证金、涨跌停板、手续费、持仓限额）、参数变更历史和交易所公告，公告附中文原文和英文摘要；网页免费，公告和参数变更历史提供免注册的 JSON 数据。
+  - `免费` `API` `中国`
+
 ## 商业数据源
 
 - [CSMAR](https://www.csmar.com/)
@@ -252,10 +256,6 @@ AKHub 是 [AKFamily](https://akfamily.xyz) 维护的金融与经济数据工具�
 - [Tapetide](https://tapetide.com/mcp)
   - 印度股票市场（NSE、BSE）数据，可通过 MCP 服务器获取：财务报表、财务指标筛选、技术指标、FII/DII 资金流向、指数期权链（日终快照）、股东持股和公告。
   - `免费增值` `API` `印度`
-
-- [China Exchange Circulars](https://chinaexchangecirculars.com/)
-  - 国内六家期货交易所上市品种的每日交易参数（保证金、涨跌停板、手续费、持仓限额）和交易所公告的英文摘要；网页和 RSS 免费，变化提醒和数据导出需付费。
-  - `免费增值` `中国`
 
 - [FlashAlpha](https://flashalpha.com)
   - 美国股票、ETF 和 CME 期货的期权分析 API：按行权价的 Gamma、Delta、Vanna、Charm 敞口，波动率曲面、期权资金流、0DTE 分析和分钟级历史回放；免费套餐每天 5 次请求。

@@ -215,6 +215,10 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
   - Shows which markets are open or closed on a given date, covering China's futures and stock exchanges, HKEX and Stock Connect, plus JPX, KRX, LME, ICE, NYSE and other overseas venues; JSON API without registration and open data under CC BY 4.0.
   - `Free` `API` `China` `Global`
 
+- [China Exchange Circulars](https://chinaexchangecirculars.com/)
+  - Daily trading parameters (margins, price limits, fees, position limits), their change history and exchange notices for futures listed on China's six futures exchanges, with the official Chinese text and English summaries; free on the web, with notices and parameter changes as JSON without registration.
+  - `Free` `API` `China`
+
 ## Commercial Data Sources
 
 - [CSMAR](https://www.csmar.com/)
@@ -252,10 +256,6 @@ AKHub is a curated list of financial and economic data tools, data sources, quan
 - [Tapetide](https://tapetide.com/mcp)
   - Indian stock market (NSE, BSE) data via an MCP server: financial statements, a ratio screener, technical indicators, FII/DII flows, index option chains (end-of-day snapshots), shareholding and filings.
   - `Freemium` `API` `India`
-
-- [China Exchange Circulars](https://chinaexchangecirculars.com/)
-  - Daily trading parameters (margins, price limits, fees, position limits) for futures listed on China's six futures exchanges, plus English summaries of exchange notices; web pages and RSS are free, alerts and data exports are paid.
-  - `Freemium` `China`
 
 - [FlashAlpha](https://flashalpha.com)
   - Options analytics API for US equities, ETFs and CME futures: gamma, delta, vanna and charm exposure by strike, volatility surfaces, options flow, 0DTE analytics and minute-level historical replay; the free plan allows 5 requests per day.

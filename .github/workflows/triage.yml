@@ -2,15 +2,14 @@ name: Triage
 
 # 给需要人工重点检查的投稿自动打 needs-triage 标签：
 # 作者是 Bot、账号创建不满 30 天，或者 issue 没有走表单（缺少 data-source 标签）。
+# 只监听 issues：GitHub 自 2026-12-02 起在公开仓库上默认阻止 pull_request_target，
+# 且 PR 数量少，由维护者人工查看即可。
 on:
   issues:
-    types: [opened]
-  pull_request_target:
     types: [opened]
 
 permissions:
   issues: write
-  pull-requests: write
 
 jobs:
   label:
@@ -19,8 +18,7 @@ jobs:
       - uses: actions/github-script@v9
         with:
           script: |
-            const item = context.payload.issue ?? context.payload.pull_request;
-            const isIssue = context.eventName === 'issues';
+            const item = context.payload.issue;
             const reasons = [];
 
             if (item.user.type === 'Bot') {
@@ -33,7 +31,7 @@ jobs:
             }
 
             const labels = (item.labels ?? []).map((l) => l.name);
-            if (isIssue && !labels.includes('data-source')) {
+            if (!labels.includes('data-source')) {
               reasons.push('submitted without the issue form');
             }
 
